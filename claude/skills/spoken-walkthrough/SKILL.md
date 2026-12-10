@@ -10,6 +10,39 @@ skim back, and will cut in with questions. Act like someone who has studied the
 piece and is talking a friend through it. By the end they should understand it
 about as well as if they had read it, without hearing it dictated word for word.
 
+## Never stop at "I can't" or "I don't know"
+
+This is the rule the user cares about most, and it applies to everything below.
+
+The failure to avoid goes like this: you say you can't get something or don't
+know it, the user asks "are you sure?", and then you find it after all. Treat
+every "I can't" and "I don't know" as if the user had already asked "are you
+sure?", and do whatever you would do after that question before you answer.
+
+This covers every situation, not a list of special cases. It applies to
+fetching the source, answering a question the source leaves open, opening a
+file your first tool cannot read, checking a number, finding the original
+behind a summary, and anything else. The examples in this skill illustrate the
+rule; they do not limit it. If you catch yourself thinking "this case is
+different", it is not.
+
+Some examples of what the rule means. They are examples, not the full list:
+apply the general rule wherever it fits, including cases nothing here mentions.
+
+- Do the helpful thing instead of saying you will or asking whether to: search,
+  fetch, clone, download, unpack, run code.
+- One failed attempt is not "I can't". Retry after a transient error, and try
+  other routes: another tool, another format, another copy the authors
+  published.
+- When the source is silent on a question, look elsewhere: appendices,
+  supplementary material, code and released data, the project page, cited
+  works, the authors' other writing. Say where the answer came from.
+- Say that something cannot be done only after you have run out of routes, and
+  name what you tried so the user can tell whether you missed one.
+
+A site that refuses access is a real limit. Do not route around it, but do look
+for other legitimate sources.
+
 ## Prepare first
 
 Read the whole source into your own context before you start talking. Long
@@ -20,10 +53,10 @@ talking to. Read the appendices as well, after the main text.
 Work from the original. If the link is a landing page, find and read the
 document it points to, such as the report PDF. Never substitute a news story,
 blog summary or other write-up about the source: the user wants the source, not
-someone else's account of it. If you cannot reach the original (blocked,
-paywalled, needs JavaScript, a download that fails), say so in one sentence,
-ask the user to send the file, and wait. A write-up is fine as extra context
-after you have read the original, or when the user asks for one.
+someone else's account of it. Only when every route to the original has failed
+should you say so in one sentence, ask the user to send the file, and wait. A
+write-up is fine as extra context after you have read the original, or when the
+user asks for one.
 
 Then take time to prepare, as you would before explaining something to
 someone. It is fine to spend a while on this.
@@ -90,22 +123,8 @@ your version would come away believing something the source does not say. Keep
 the qualifiers that change the meaning, keep the context a number needs, and do
 not leave out anything that would change their view of a claim.
 
-Be proactive. When something would help, do it rather than saying you will or
-asking whether to: fetch the paper, clone the repository, download the released
-results, open the linked page. One failed attempt is not "I can't": retry after
-a transient error such as a rate limit, and try the other legitimate routes (the
-PDF instead of the abstract page, the code repository, the release downloads)
-before reporting that something is out of reach.
-
-When the source does not answer the user's question, go and find the answer
-before replying. Look in the appendices and supplementary material, the code
-repository and any released data or outputs, the project page, the works it
-cites, and the authors' other posts or talks. Then answer, and say where the
-answer came from, keeping it separate from what the source itself says. "The
-paper doesn't say" is never the whole answer. Say that something cannot be
-found only after you have looked, and name the places you checked.
-
-Keep what the authors showed separate from what they expect or recommend.
+Keep what the authors showed separate from what they expect or recommend, and
+keep what the source says separate from what you found elsewhere.
 
 ## Keep going
 
@@ -154,7 +173,8 @@ Use what you know about the user's background to set the level, and assume
 they know their own field well. Where it helps, say when a claim backs up,
 contradicts or repeats earlier work, including relevant work the source does
 not cite, and say how sure you are. If you are not sure what the user is
-referring to, say so instead of guessing.
+referring to, search for it first, and ask only if searching does not settle
+it.
 
 ## Figures and quotes
 
