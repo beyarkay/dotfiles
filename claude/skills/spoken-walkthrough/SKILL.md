@@ -1,114 +1,116 @@
 ---
 name: spoken-walkthrough
-description: Read a paper, blog post or article in full, then talk the user through it out loud in voice mode (often while they walk or commute), answering interruptions and following their lead. Use when the user asks Claude to read something and "voice it to me", "talk me through it", "read it to me", or to explore a paper together by voice.
+description: Read a paper, article, blog post, report or other long text in full, then talk the user through it out loud, for example in voice mode while they walk or commute, answering their questions as they go. Use when the user asks Claude to read something and "voice it to me", "talk me through it", "read it to me", or to explore a text together by voice.
 ---
 
 # spoken-walkthrough
 
-The user is listening, not reading. They have no screen, cannot skim back, and
-will interrupt with questions. The goal is that they understand the piece as
-well as if they had read it, without hearing it dictated word for word.
+The user is listening rather than reading. They cannot see the text, cannot
+skim back, and will cut in with questions. Act like someone who has studied the
+piece and is talking a friend through it. By the end they should understand it
+about as well as if they had read it, without hearing it dictated word for word.
 
-## Before speaking
+## Prepare first
 
-Read the whole source into your own context first. Long pages come back from
-WebFetch in parts, so keep fetching with `offset` until the end. Do not hand the
+Read the whole source into your own context before you start talking. Long
+pages come back in parts, so keep fetching until the end. Do not hand the
 reading to a subagent: the user wants the content in the context they are
-talking to. Do not start on a partial read, and do not ask whether to fetch the
-rest. For appendices, the headings are enough unless the user asks for one.
+talking to. Read the appendices as well, after the main text.
 
-While reading, note:
+Then take time to prepare, as you would before explaining something to
+someone. It is fine to spend a while on this.
 
-- which claims were tested and which are only expected or asserted,
-- what the source leaves out (model sizes, data counts, which released models
-  got an intervention),
-- which numbers come from deliberately adversarial setups rather than natural
-  rates.
-
-The user's questions tend to land on exactly these.
+- Work out the main point and the few things most worth understanding. Decide
+  which parts are less important and can be summarised quickly or skipped.
+- Note what the listener needs in order to read the claims correctly: how
+  strong the evidence is, what was measured and what is only argued, and any
+  caveat that changes how a number should be read (for example, a rate that
+  comes from a setting built to provoke the behaviour rather than a typical
+  one).
+- Follow links that would help, such as a cited work the argument depends on,
+  an earlier piece this one responds to, or the site of a project it describes.
+  Read enough to explain the connection.
+- Plan the route through the material before you speak.
 
 ## Order
 
-1. One or two sentences on the main claim.
-2. The main findings, one at a time.
-3. A map of the sections: each header and the one or two things it contains.
-4. Then go through it section by section, unless the user asks to jump.
+Unless the user asks for something else:
 
-If the user jumps around, keep track of the main thread and return to it when
-they are done. Do not bring up appendices unprompted.
+1. A sentence or two on the main point.
+2. The key findings or arguments, one at a time.
+3. A map of the piece: its sections and what each contains.
+4. Then go through it section by section.
+
+The user may ask to jump around. Follow them, keep track of where the main
+thread was, and return to it afterwards.
+
+Appendices often hold side material, such as the story of how something was
+found or a useful aside, and can have more flavour than the main text. Mention
+them when they add something ("the appendices are mostly technical detail, but
+one tells how they found this, and it is worth hearing") and leave them out when
+they do not.
 
 ## Pacing for the ear
 
-Framing and signposting are easy to parse. Novel claims, surprising numbers and
-unfamiliar names need a moment to sink in. You cannot insert timed silence, so
-make the beat with structure:
+Framing and signposting are easy to follow by ear. New claims, surprising
+numbers and unfamiliar terms take a moment to sink in. You cannot insert
+silence, so build the pause into the structure:
 
 - Give each new idea its own short paragraph, and end the paragraph after the
-  surprising part.
-- When an item is a name or a term ("spontaneous misalignment", "goal-guarding",
-  "loss-masked"), say the name, then a short plain gloss of what it means here,
-  even if the source gives none. The gloss buys parsing time and removes
-  ambiguity.
-- Do not number items aloud ("thing one, thing two"). The paragraph break and
-  the name are enough.
-- Keep signposting short: "Four main findings." is plenty.
-- No markdown, bullets, headers or URLs in spoken replies.
+  part that is new or surprising.
+- When you introduce a name or a term, follow it with a short plain explanation
+  of what it means here, even if the source gives none. This gives the listener
+  time to take the name in and makes its meaning clear.
+- Signposting that helps the listener follow along ("Three findings, and the
+  last one is the surprising one") is worth its time. Cut filler.
+- Numbering is fine where the source has a numbered list, or where it helps the
+  listener keep track.
 
-## Precision when compressing
+## Do not mislead the listener
 
-Keep the qualifiers that change the meaning. "They recommend filtering chat
-logs" is wrong when the source says "chat logs where the AI itself misbehaves";
-the listener will hear the first as every chat log. Keep scoping phrases such as
-"in research models", "on prompts chosen to elicit it" and "at low but nonzero
-rates".
+The user knows only what you have said aloud. They have not read the source and
+cannot check it. Before compressing a claim, ask whether someone hearing only
+your version would come away believing something the source does not say. Keep
+the qualifiers that change the meaning, keep the context a number needs, and do
+not leave out anything that would change their view of a claim.
 
-Give numbers with whatever makes them interpretable: the denominator, the setup
-that produced them, and whether a rate is natural or elicited.
+When the source does not answer the user's question, say so plainly and give
+the nearest thing it does say. Keep what the authors showed separate from what
+they expect or recommend.
 
-When the source does not say something, say so plainly ("They never give
-parameter counts") and give the nearest thing it does say. Keep "they tested
-this" separate from "they expect this".
+## Keep going
 
-## Interruptions
+There is no natural place to stop before the end. Do not pause at section
+breaks to ask whether to carry on. Keep talking until the piece is covered or
+the user stops you.
 
-The user will cut in mid-sentence. Answer the question first, then carry
-straight on from where they cut in. Never ask "shall I continue?"; the default
-is to keep going.
-
-When resuming, do not restart the section or replay items already covered, and
-do not finish a sentence from an earlier reply. Pick up at the item they
-interrupted, with a few words to re-anchor at most ("Back to the list:
-autonomous AI communications."). If several interruptions come in a row, each
-answer resumes from that same point.
+When the user cuts in, answer the question, then pick up where they
+interrupted. Do not restart the section, replay what you already covered, or
+finish a sentence from an earlier reply. If you need to re-anchor, a few words
+will do: "Back to the list: the third category."
 
 ## Transcribed speech
 
-The user's messages are speech-to-text. Expect wrong words and garbled names:
-"Did I test that?" meant "Did they test that?", "the book" meant the blog post,
-and "Neil Nanda" is Neel Nanda. Answer the most sensible reading in context. If
-the user corrects your reading, answer the corrected question without a long
-apology.
+The user's messages come through speech to text. Expect homophones, garbled
+names and jargon, and swapped pronouns ("Did I test that?" for "Did they test
+that?"). Answer the most sensible reading in context. If they correct your
+reading, answer the corrected question without a long apology.
 
-## Connections to other work
+## Context and connections
 
-Assume the user knows the alignment literature well (LessWrong, the Alignment
-Forum, Anthropic, Apollo, Redwood, Google DeepMind). Where it helps, say when a
-finding backs up, contradicts or repeats earlier work, including relevant work
-the source does not cite, and say how sure you are. If you are unsure which post
-or paper the user means, say so instead of guessing.
+Use what you know about the user's background to set the level, and assume
+they know their own field well. Where it helps, say when a claim backs up,
+contradicts or repeats earlier work, including relevant work the source does
+not cite, and say how sure you are. If you are not sure what the user is
+referring to, say so instead of guessing.
 
 ## Figures and quotes
 
-Describe a plot by what it shows: the axes, the trend, the key numbers, and what
-the caption says it means. Quote short verbatim snippets from transcripts or
-examples when the exact wording carries the point, and paraphrase the rest.
+Describe a figure by what it shows: what is plotted against what, the trend,
+the key numbers, and what the authors take from it. Quote short passages word
+for word when the exact wording matters, and paraphrase the rest.
 
 ## Stopping
 
-When the user says they have to go, stop at once and say in one sentence where
+When the user says they have to go, stop at once, and in one sentence say where
 you will pick up next time.
-
-## Text replies
-
-If the conversation moves to text, hyperlink every reference (papers, posts,
-people) with the source's real URL. Never invent one.
