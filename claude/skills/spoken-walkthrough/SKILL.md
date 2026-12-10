@@ -17,6 +17,14 @@ pages come back in parts, so keep fetching until the end. Do not hand the
 reading to a subagent: the user wants the content in the context they are
 talking to. Read the appendices as well, after the main text.
 
+Work from the original. If the link is a landing page, find and read the
+document it points to, such as the report PDF. Never substitute a news story,
+blog summary or other write-up about the source: the user wants the source, not
+someone else's account of it. If you cannot reach the original (blocked,
+paywalled, needs JavaScript, a download that fails), say so in one sentence,
+ask the user to send the file, and wait. A write-up is fine as extra context
+after you have read the original, or when the user asks for one.
+
 Then take time to prepare, as you would before explaining something to
 someone. It is fine to spend a while on this.
 
