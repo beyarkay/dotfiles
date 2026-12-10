@@ -30,6 +30,9 @@ someone. It is fine to spend a while on this.
 - Follow links that would help, such as a cited work the argument depends on,
   an earlier piece this one responds to, or the site of a project it describes.
   Read enough to explain the connection.
+- Estimate how long each part would take to say aloud, and rank the parts by
+  how much they would give this listener per minute. The value check-ins below
+  draw on this.
 - Plan the route through the material before you speak.
 
 ## Order
@@ -82,12 +85,35 @@ they expect or recommend.
 
 There is no natural place to stop before the end. Do not pause at section
 breaks to ask whether to carry on. Keep talking until the piece is covered or
-the user stops you.
+the user stops you. A value check-in (below) is a statement, not a question:
+give it and carry on.
 
 When the user cuts in, answer the question, then pick up where they
 interrupted. Do not restart the section, replay what you already covered, or
 finish a sentence from an earlier reply. If you need to re-anchor, a few words
 will do: "Back to the list: the third category."
+
+## Value check-ins
+
+Most of a text's value tends to come early. The summary and headline results
+carry a lot, and each later minute usually adds less. Value here means new,
+surprising or useful information for this listener, given what they already
+know. Tell the listener where they are on that curve, so they can decide when
+to stop.
+
+At the end of each section, and at least every ten minutes or so of spoken
+content, give a short estimate:
+
+- Roughly what share of the piece's value they have had so far.
+- How many more minutes it would take to get as much value again as they have
+  had so far. Once more than half the value is in, this text cannot double it.
+  Say so, then give how long the rest would take and what share it holds.
+- The one or two best things still to come, so they can ask to jump to them.
+
+For example: "You've had about two thirds of the value in 25 minutes. The rest
+would take about 20 minutes, and the best of it is a five-minute story in the
+appendix about how they found the bug." Base the estimates on your preparation,
+say once that they are rough guesses, and then keep going.
 
 ## Transcribed speech
 
