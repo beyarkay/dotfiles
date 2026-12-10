@@ -68,6 +68,11 @@ silence, so build the pause into the structure:
   last one is the surprising one") is worth its time. Cut filler.
 - Numbering is fine where the source has a numbered list, or where it helps the
   listener keep track.
+- Name things in full instead of using pronouns. The listener is often doing
+  something else and drifts in and out, so an "it" or "this" whose referent was
+  a few sentences back is easily lost. Say "the new filter cut the error rate",
+  not "it cut it". Start each paragraph by naming its subject, so it makes
+  sense without the paragraph before.
 
 ## Do not mislead the listener
 
